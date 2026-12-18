@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Nosotros</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --card: #faf8f5;
+      --border: #e7e0d6;
+      --text: #1c1917;
+      --muted: #78716c;
+      --accent: #4d5c3f;
+      --accent-soft: #efeae2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: 0 2px 12px rgba(58, 52, 48, 0.03);
+    }
+
+    header.doc-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 2.25rem 0 0.75rem;
+      font-size: 1.35rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 1.4rem 0 0.45rem;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    ul {
+      margin: 0 0 1.1rem;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    .callout {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin: 1.25rem 0;
+      font-size: 0.95rem;
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    footer.doc-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 1.25rem 0.75rem 3rem;
+      }
+
+      .card {
+        padding: 1.6rem 1.25rem;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar" aria-label="Navegación de documentos">
+      <a class="brand" href="/nosotros/privacy/es/">Nosotros</a>
+      <div class="nav-links">
+        <a href="/nosotros/privacy/">Privacy (EN)</a>
+        <a class="active" href="/nosotros/privacy/es/">Privacidad (ES)</a>
+        <a href="/nosotros/terms/">Terms (EN)</a>
+        <a href="/nosotros/terms/es/">Términos (ES)</a>
+      </div>
+    </nav>
+
+    <main class="card">
+      <header class="doc-header">
+        <span class="eyebrow">Política de Privacidad</span>
+        <h1>Política de Privacidad de Nosotros</h1>
+        <p class="meta">
+          <strong>Fecha de vigencia:</strong> 17 de diciembre de 2026 &middot;
+          <strong>App:</strong> Nosotros (<code>com.owenbueno.nosotros</code>) &middot;
+          <strong>Operador:</strong> Mancos Games
+        </p>
+      </header>
+
+      <p>
+        Esta Política de Privacidad explica cómo <strong>Mancos Games</strong> ("nosotros", "nuestro")
+        recopila, utiliza, almacena y protege tu información cuando usas la aplicación Android <strong>Nosotros</strong>
+        (<code>com.owenbueno.nosotros</code>) y sus páginas web relacionadas, incluidas nuestras páginas de invitación
+        y eliminación de cuenta (en conjunto, el "Servicio").
+      </p>
+
+      <div class="callout">
+        <strong>Nuestro compromiso principal:</strong> Nosotros es un espacio privado diseñado para dos personas
+        vinculadas en pareja. <strong>No</strong> vendemos tus datos personales a terceros y <strong>no</strong>
+        usamos el contenido privado de tu pareja para crear perfiles publicitarios.
+      </div>
+
+      <h2>1. Elegibilidad y privacidad de menores</h2>
+      <p>
+        Nosotros está dirigida a adultos y adolescentes de <strong>13 años o más</strong> (o 18 años o más cuando
+        la ley local así lo exija). El Servicio no está dirigido a menores de 13 años y no recopilamos
+        intencionalmente datos personales de menores de 13 años. Si crees que un menor de 13 años nos ha
+        proporcionado datos personales, escríbenos a
+        <a href="mailto:me@owenbueno.com">me@owenbueno.com</a> para eliminarlos de inmediato.
+      </p>
+
+      <h2>2. Información que recopilamos</h2>
+
+      <h3>A. Datos de cuenta y perfil</h3>
+      <p>Cuando creas y personalizas tu cuenta en Nosotros, recopilamos:</p>
+      <ul>
+        <li><strong>Correo electrónico</strong> (usado para iniciar sesión, recuperar tu cuenta y recibir avisos esenciales del servicio)</li>
+        <li><strong>Nombre para mostrar</strong></li>
+        <li><strong>Contraseña</strong> (almacenada exclusivamente mediante un hash criptográfico; nunca guardamos contraseñas en texto plano)</li>
+        <li><strong>Foto de perfil opcional</strong></li>
+        <li><strong>Fecha de aniversario</strong></li>
+        <li><strong>Etiquetas de preferencias personales</strong> (gustos y disgustos que decidas agregar)</li>
+      </ul>
+
+      <h3>B. Contenido compartido en pareja (privado entre los dos miembros vinculados)</h3>
+      <p>
+        Cuando vinculas tu cuenta con tu pareja, el contenido que creas se comparte exclusivamente entre las dos
+        cuentas vinculadas en tu espacio de pareja:
+      </p>
+      <ul>
+        <li>
+          <strong>Rituales Diarios (Daily Rituals):</strong> Tus respuestas a las preguntas diarias. Las respuestas
+          permanecen ocultas para tu pareja hasta que ambos respondan.
+        </li>
+        <li>
+          <strong>Cartas y notas de voz:</strong> Cartas escritas, fotos adjuntas y notas de voz cortas opcionales.
+          Las notas de voz se graban con el micrófono del dispositivo (permiso <code>RECORD_AUDIO</code>)
+          <strong>únicamente cuando pulsas Grabar</strong>. Nosotros nunca graba audio en segundo plano.
+        </li>
+        <li>
+          <strong>Álbum de Momentos (Moment Album):</strong> Fotos que subes junto con sus títulos, fechas y descripciones.
+        </li>
+        <li>
+          <strong>Inicio en vivo y espacios compartidos:</strong> Toques rápidos de corazón, notas adhesivas,
+          cuentas regresivas compartidas, deseos, cuidado y atuendos de la mascota virtual, y linternas de recuerdos
+          del invernadero/árbol.
+        </li>
+      </ul>
+
+      <h3>C. Permisos del dispositivo</h3>
+      <ul>
+        <li>
+          <strong>Micrófono (<code>RECORD_AUDIO</code>):</strong> Se solicita únicamente cuando decides grabar una
+          nota de voz para una carta. Puedes denegar o revocar este permiso en los ajustes de Android en cualquier
+          momento y seguir usando el resto de la aplicación.
+        </li>
+        <li>
+          <strong>Acceso a fotos y archivos multimedia:</strong> Se utiliza únicamente cuando eliges una imagen para
+          tu foto de perfil, una carta o el Álbum de Momentos.
+        </li>
+      </ul>
+
+      <h3>D. Dispositivo, notificaciones push y diagnósticos</h3>
+      <p>Para enviar notificaciones, conservar enlaces de invitación y mantener la app estable, recopilamos:</p>
+      <ul>
+        <li>
+          <strong>Tokens de dispositivo de Firebase Cloud Messaging (FCM):</strong> Se usan únicamente para entregar
+          notificaciones push sobre la actividad de tu pareja y recordatorios.
+        </li>
+        <li>
+          <strong>Firebase Crashlytics:</strong> Registros de fallos (crash logs) y diagnósticos básicos del
+          dispositivo (como versión del sistema operativo, versión de la app y modelo) para detectar y corregir errores.
+        </li>
+        <li>
+          <strong>Google Play Install Referrer:</strong> Se utiliza en la primera instalación para conservar los
+          códigos de invitación de pareja y facilitar la vinculación tras instalar desde Google Play.
+        </li>
+      </ul>
+
+      <h3>E. Lista de espera de iOS (página web de invitación)</h3>
+      <p>
+        Si visitas un enlace web de invitación de Nosotros y te registras voluntariamente en la lista de espera de
+        iOS, recopilamos el <strong>correo electrónico</strong> y la <strong>nota de respuesta opcional</strong> que
+        envíes para avisarte cuando iOS esté disponible o entregar tu respuesta.
+      </p>
+
+      <h3>F. Suscripciones y publicidad</h3>
+      <ul>
+        <li>
+          <strong>Suscripciones Nosotros+:</strong> Las suscripciones opcionales con renovación automática se
+          procesan mediante <strong>Google Play</strong> y se gestionan con <strong>RevenueCat</strong>. Recibimos
+          el estado de la suscripción, los derechos activos y un identificador de compra anonimizado, nunca los
+          datos completos de tu tarjeta. Una suscripción activa de Nosotros+ de uno de los miembros desbloquea las
+          funciones premium para ambos miembros de la pareja vinculada.
+        </li>
+        <li>
+          <strong>Publicidad:</strong> Actualmente Nosotros <strong>no</strong> muestra anuncios de terceros. En el
+          futuro podríamos ofrecer anuncios recompensados opcionales; si se activan, actualizaremos esta Política de
+          Privacidad y solicitaremos los consentimientos correspondientes antes de habilitarlos.
+        </li>
+      </ul>
+
+      <h2>3. Cómo usamos tu información</h2>
+      <p>Usamos la información recopilada estrictamente para:</p>
+      <ul>
+        <li>Crear, autenticar y mantener tu cuenta y el vínculo de pareja;</li>
+        <li>Almacenar y sincronizar el contenido privado compartido entre tu dispositivo y el de tu pareja;</li>
+        <li>Enviar notificaciones push mediante FCM;</li>
+        <li>Procesar y verificar los beneficios de Nosotros+ a través de Google Play y RevenueCat;</li>
+        <li>Diagnosticar errores, supervisar la estabilidad y mejorar el rendimiento de la app;</li>
+        <li>Atender solicitudes de soporte y de eliminación de cuenta;</li>
+        <li>Prevenir abusos, fraudes o incumplimientos de nuestros Términos de Servicio.</li>
+      </ul>
+
+      <h2>4. Almacenamiento, seguridad y proveedores de servicios</h2>
+      <p>Aplicamos medidas técnicas y organizativas para proteger tus datos:</p>
+      <ul>
+        <li><strong>Cifrado en tránsito:</strong> Toda la información transmitida entre la aplicación y nuestros servidores se cifra mediante HTTPS/TLS.</li>
+        <li><strong>Bases de datos y almacenamiento multimedia:</strong> Los datos de cuenta y contenido de pareja se almacenan en <strong>MongoDB</strong>, y las fotos y notas de voz subidas se guardan en almacenamiento de objetos en la nube (<strong>Cloudflare R2 / compatible con S3</strong>).</li>
+        <li><strong>Proveedores de servicios:</strong> Trabajamos únicamente con proveedores necesarios para operar el Servicio: Google Firebase (FCM y Crashlytics), Google Play (facturación e Install Referrer), RevenueCat (gestión de suscripciones), MongoDB y Cloudflare R2 / almacenamiento compatible con S3.</li>
+      </ul>
+      <p>
+        <strong>No</strong> vendemos, alquilamos ni intercambiamos tus datos personales con terceros. Solo podríamos
+        divulgar información cuando lo exija la ley aplicable, una orden judicial o para proteger la seguridad y los
+        derechos de los usuarios.
+      </p>
+
+      <h2>5. Desvinculación vs. eliminación de cuenta y retención de datos</h2>
+      <p>Siempre tienes el control de tu vínculo de pareja y de tu cuenta:</p>
+      <ul>
+        <li>
+          <strong>Desvincularse de una pareja:</strong> Desvincularse desconecta tu cuenta de la cuenta de tu pareja
+          y detiene de inmediato el intercambio futuro y las notificaciones de pareja. Desvincularse no elimina tu
+          propia cuenta ni tus datos personales de perfil.
+        </li>
+        <li>
+          <strong>Eliminar tu cuenta:</strong> Puedes eliminar tu cuenta de forma permanente en cualquier momento
+          desde la app en <strong>Us &rarr; Delete my account</strong> (o <strong>Nosotros &rarr; Eliminar mi cuenta</strong>),
+          o desde la web en
+          <a href="https://vm.owenbueno.com/account/delete">https://vm.owenbueno.com/account/delete</a>.
+          Al eliminar tu cuenta se borran de forma permanente tus datos personales (correo electrónico, nombre para
+          mostrar, contraseña cifrada, foto de perfil, etiquetas de preferencias y tokens FCM) y tus archivos
+          multimedia personales de nuestras bases de datos activas y almacenamiento de objetos.
+        </li>
+        <li>
+          <strong>Retención:</strong> Conservamos tus datos solo mientras tu cuenta permanezca activa o sea necesario
+          para prestar el Servicio. Los registros de diagnóstico de Crashlytics se conservan según la ventana de
+          retención estándar de Firebase.
+        </li>
+      </ul>
+
+      <h2>6. Tus derechos de privacidad (GDPR / CCPA y leyes similares)</h2>
+      <p>Según tu lugar de residencia, puedes tener derecho a:</p>
+      <ul>
+        <li><strong>Acceso:</strong> Solicitar una copia de los datos personales que conservamos sobre ti.</li>
+        <li><strong>Corrección:</strong> Actualizar o corregir tus datos de cuenta y perfil directamente en la app o escribiéndonos.</li>
+        <li><strong>Eliminación:</strong> Eliminar tu cuenta y datos personales desde la app o desde nuestra página web de eliminación.</li>
+        <li><strong>Portabilidad y limitación:</strong> Solicitar la exportación o limitación del tratamiento cuando corresponda conforme al GDPR o leyes equivalentes.</li>
+        <li><strong>Exclusión de venta (CCPA/CPRA):</strong> No vendemos información personal ni la compartimos para publicidad conductual entre contextos.</li>
+      </ul>
+      <p>
+        Para ejercer cualquiera de estos derechos, contáctanos en
+        <a href="mailto:me@owenbueno.com">me@owenbueno.com</a>.
+      </p>
+
+      <h2>7. Cambios a esta Política de Privacidad</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad ocasionalmente. Cuando realicemos cambios importantes,
+        actualizaremos la Fecha de vigencia al inicio de esta página y te notificaremos dentro de la app o por
+        correo electrónico cuando corresponda.
+      </p>
+
+      <h2>8. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad o tus datos personales, contáctanos:<br />
+        <strong>Operador:</strong> Mancos Games<br />
+        <strong>Correo electrónico:</strong> <a href="mailto:me@owenbueno.com">me@owenbueno.com</a><br />
+        <strong>Portal de eliminación de cuenta:</strong> <a href="https://vm.owenbueno.com/account/delete">https://vm.owenbueno.com/account/delete</a>
+      </p>
+
+      <footer class="doc-footer">
+        <span>Nosotros (<code>com.owenbueno.nosotros</code>)</span>
+        <span><a href="/nosotros/terms/es/">Ver Términos de Servicio</a></span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
